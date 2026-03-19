@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  
+  <title>Frontend Mentor | Typing Speed Test</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+<main class="container">
+ <!-- Top header -->
+  <header class="top-bar">
+    <div class="tittle">
+      <h1>
+        <img src="./assets/logo.svg" alt="">
+        Typing Speed Test
+      </h1>
+      <p>Type as fast as you can in 60 seconds</p>
+    </div>
+    <div class="personal-best">
+      🏆Personal best: <span>92 WPM</span>
+    </div>
+
+  </header>
+<!-- Settings -->
+   <section class="settings">
+    <div class="setting">
+      <span>WPM: <strong id="wpm">40</strong></span> 
+      <span>Accuracy: <strong id="accuracy">94%</strong></span>
+       <span>Time: <strong id="time">0.46</strong></span>
+    
+    </div>
+      <div class="setting">
+      <label for="difficulty">Difficulty</label>
+      <button class="easy">Easy</button>
+      <button class="medium">Medium</button>
+      <button class="hard">Hard</button>
+      </div>
+
+      <div class="setting">
+        <label for="mode">Mode</label>
+        <button class="timed">Timed(60s)</button>
+        <button class="passage">Passage</button>
+       
+      </div>
+    </section>
+    <hr class="divider">
+    <!-- Typing Text -->
+ <section class="typing-area">
+  <p class="typing-text"><span class="green">The archaeological expedition un<span class="underline">ear</span>thed artifacts that
+     complicated prev<span class="underline">ailing</span>theories
+     about Bro</span><span class="grey">n</span>ze Age trade networks. Obsidian from Anatolia, lapis lazuli from Afghanistan,
+      and amber from the Baltic— all discovered in a single Mycenaean tomb—suggested 
+      commercial connections far more extensive than previously hypothesized. "We've underestimated ancient peoples'
+       navigational capabilities and their appetite for luxury goods," the lead researcher observed. "Globalization isn't as modern as we assume."</p>
+ </section>
+ <hr class="divider">
+ <!-- Restart -->
+  <div class="restart">
+     <button class="restart-btn">Restart Test <img src="./assets/images/icon-restart.svg" alt=""></button>
+  </div>
+</main>
+  
+  <!-- Test Complete End -->
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="https://github.com/siddiK-rahman">Siddik Rahman</a>.
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
